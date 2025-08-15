@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@tamagui/babel-plugin": "^1.132.15",
+    "@tamagui/metro-plugin": "^1.132.15",
+    "@tamagui/shorthands": "^1.132.15",
+    "@tamagui/themes": "^1.132.15",
+    "react-native-reanimated": "^4.0.1",
+    "react-native-svg": "^15.12.1",
+    "tamagui": "^1.132.15"
+  }
+}
